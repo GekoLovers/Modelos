@@ -1,0 +1,595 @@
+# OBJ Material Export by Luxion KeyShot
+
+newmtl Glass Basic Black #1
+Kd 0.196078 0.196078 0.196078
+
+newmtl Glass Basic White #3
+Kd 1 1 1
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Glass Basic White #3
+Kd 1 1 1
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Glass Basic Black #1
+Kd 0.196078 0.196078 0.196078
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl *3
+Kd 0.152941 0.0862745 0.0823529
+
+newmtl *3
+Kd 0.152941 0.0862745 0.0823529
+
+newmtl *3
+Kd 0.152941 0.0862745 0.0823529
+
+newmtl Glass Basic White #3
+Kd 1 1 1
+
+newmtl Glass Basic White #3
+Kd 1 1 1
+
+newmtl Glass Basic White #3
+Kd 1 1 1
+
+newmtl *5
+Kd 0.494118 0.254902 0.247059
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl E-Leather SL3UL CARMINE 023 #1
+Kd 0.3 0.3 0.3
+
+newmtl E-Leather SL3UL CARMINE 023 #1
+Kd 0.3 0.3 0.3
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Nylon Weave Black 3mm #1
+Kd 0.500008 0.500008 0.499992
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl [Color A08]8
+Kd 0.168627 0.168627 0.168627
+
+newmtl [Color B06]4
+Kd 0.772549 0.780392 0.788235
+
+newmtl Steel Rough Diamond Plate 01 Displace #1
+Kd 0.619608 0.592157 0.572549
+
+newmtl [Color E01]
+Kd 0 0 0
+
+newmtl [Color H08]
+Kd 0.0392157 0.0392157 0.0392157
+
+newmtl Steel Textured #2
+Kd 0.619608 0.592157 0.572549
+
+newmtl [Color A08]10
+Kd 0.788235 0.788235 0.788235
+
+newmtl Hard Textured Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl [Color A08]10
+Kd 0.788235 0.788235 0.788235
+
+newmtl Hard Textured Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl [Color A08]10
+Kd 0.788235 0.788235 0.788235
+
+newmtl [Color A08]10
+Kd 0.788235 0.788235 0.788235
+
+newmtl Hard Textured Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Steel Textured #2
+Kd 0.619608 0.592157 0.572549
+
+newmtl Steel Textured #2
+Kd 0.619608 0.592157 0.572549
+
+newmtl *4
+Kd 0.615686 0.25098 0.262745
+
+newmtl *4
+Kd 0.615686 0.25098 0.262745
+
+newmtl *4
+Kd 0.615686 0.25098 0.262745
+
+newmtl *4
+Kd 0.615686 0.25098 0.262745
+
+newmtl *8
+Kd 0.768627 0.756863 0.733333
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl [Color B07]
+Kd 0.619608 0 0
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl *5
+Kd 0.494118 0.254902 0.247059
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Glass Basic White #3
+Kd 1 1 1
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Steel Rough Scratched #1
+Kd 0.64 0.64 0.64
+
+newmtl Glass Ridges White #2
+Kd 1 1 1
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Steel Rough Scratched #1
+Kd 0.64 0.64 0.64
+
+newmtl Glass Ridges White #2
+Kd 1 1 1
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Glass Basic White #3
+Kd 1 1 1
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Glass Basic Black #1
+Kd 0.196078 0.196078 0.196078
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Magnesium Rough #1
+Kd 0.792157 0.819608 0.933333
+
+newmtl Paint Metallic Dark Jasmine #1
+Kd 0.662745 0.670588 0.47451
+
+newmtl TOPO2 tire-rubber #2
+Kd 0.0025 0.0025 0.0025
+
+newmtl TOPO2 tire-rubber #2
+Kd 0.0025 0.0025 0.0025
+
+newmtl Magnesium Rough #1
+Kd 0.792157 0.819608 0.933333
+
+newmtl Paint Metallic Dark Jasmine #1
+Kd 0.662745 0.670588 0.47451
+
+newmtl TOPO2 tire-rubber #2
+Kd 0.0025 0.0025 0.0025
+
+newmtl TOPO2 tire-rubber #2
+Kd 0.0025 0.0025 0.0025
+
+newmtl Magnesium Rough #1
+Kd 0.792157 0.819608 0.933333
+
+newmtl Paint Metallic Dark Jasmine #1
+Kd 0.662745 0.670588 0.47451
+
+newmtl TOPO2 tire-rubber #2
+Kd 0.0025 0.0025 0.0025
+
+newmtl TOPO2 tire-rubber #2
+Kd 0.0025 0.0025 0.0025
+
+newmtl Magnesium Rough #1
+Kd 0.792157 0.819608 0.933333
+
+newmtl Paint Metallic Dark Jasmine #1
+Kd 0.662745 0.670588 0.47451
+
+newmtl TOPO2 tire-rubber #2
+Kd 0.0025 0.0025 0.0025
+
+newmtl TOPO2 tire-rubber #2
+Kd 0.0025 0.0025 0.0025
+
+newmtl Glass Ridges White #2
+Kd 1 1 1
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Paint Matte Orange #1
+Kd 0.0900001 0.0900001 0.0899999
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
+
+newmtl Hard Rough Plastic Black #1
+Kd 0.0117647 0.0117647 0.0117647
